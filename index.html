@@ -23,7 +23,7 @@ description: "Open directory of AI tools I keep for my coding agents. Find codin
           {% endif %}
         {% endfor %}
       </nav>
-      <p class="home-hero__sub">Updated {{ site.time | date: "%Y-%m-%d" }} · Filter by use case, pricing, or API. <a href="https://github.com/vocino/ai-tools?tab=contributing-ov-file" style="color:var(--brand)">Add a tool</a> — PRs welcome →</p>
+      <p class="home-hero__sub">Updated {{ site.time | date: "%Y-%m-%d" }} · Filter by use case, pricing, or API. <a href="{{ '/submit/' | relative_url }}" style="color:var(--brand)">Add a tool</a> — free PR or $29 fast lane →</p>
     </section>
 
     <section class="results-shell" aria-label="AI tools open directory maintained by Vocino">
@@ -65,7 +65,7 @@ description: "Open directory of AI tools I keep for my coding agents. Find codin
         <iconify-icon icon="tabler:search" class="empty-state__icon" aria-hidden="true"></iconify-icon>
         <p class="empty-state__title">No tools match your filters</p>
         <p>Try removing some filters or broadening your search.</p>
-        <p><a href="https://github.com/vocino/ai-tools?tab=contributing-ov-file" target="_blank" rel="noopener noreferrer">add a tool — pr welcome</a> →</p>
+        <p><a href="{{ '/submit/' | relative_url }}">add a tool — free pr or $29 fast lane</a> →</p>
         <div style="margin-top:1.5rem;width:100%;text-align:left">
           <p style="font-family:var(--font-mono);font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.06em;text-align:center;margin-bottom:0.8rem">try these instead</p>
           <div class="tools-grid">

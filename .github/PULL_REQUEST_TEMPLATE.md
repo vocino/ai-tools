@@ -12,6 +12,11 @@
 - [ ] Website URL valid + publicly accessible
 - [ ] No existing files modified unless adding taxonomy value
 
+**Your relationship to the tool:** built it / work on it / no affiliation
+
+Free submissions are reviewed in batches, no timeline. Want a 7-day review? Fast lane is $29: https://ai.vocino.com/submit/
+Outbound links are `nofollow`. Out of scope: entertainment, face-rating, humanizers, interview-cheating tools, credit resellers, trading bots.
+
 ### What does it do? (1-2 sentences)
 
 ### Why should Vocino include it? (helps shipping how?)

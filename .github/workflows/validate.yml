@@ -13,6 +13,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Reject self-featured listings
+        run: |
+          # featured_until is the paid fast-lane Sponsored badge. Maintainer only.
+          if git diff "origin/${{ github.base_ref }}...HEAD" -- _tools | grep -E '^\+featured_until:'; then
+            echo "featured_until is set by the maintainer for fast-lane listings. Remove it."
+            exit 1
+          fi
 
       - uses: actions/setup-node@v4
         with:

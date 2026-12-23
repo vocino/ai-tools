@@ -2,6 +2,12 @@
 layout: default
 ---
 {% include json-ld.html tool=page %}
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% assign sponsored = false %}
+{% if page.featured_until %}
+  {% assign featured_until = page.featured_until | date: "%Y-%m-%d" %}
+  {% if featured_until >= today %}{% assign sponsored = true %}{% endif %}
+{% endif %}
 
 <div class="tool-detail-wrap">
 <article class="tool-detail">
@@ -14,13 +20,14 @@ layout: default
       <a href="{{ '/' | relative_url }}?pricing={{ page.pricing }}" class="tool-card__pricing pricing-{{ page.pricing }}">{{ page.pricing }}</a>
        {% if page.api %}<a href="{{ '/' | relative_url }}?api=true" class="tag">API</a>{% endif %}
        {% if page.self_hosted %}<a href="{{ '/' | relative_url }}?self_hosted=true" class="tag">Self-hosted</a>{% endif %}
+       {% if sponsored %}<span class="tag">Sponsored</span>{% endif %}
       </div>
     </div>
 
     <p class="tool-detail__description">{{ page.description }}</p>
 
     <div class="tool-detail__actions">
-      <a href="{{ page.website }}" class="tool-detail__visit" target="_blank" rel="noopener" referrerpolicy="origin">
+      <a href="{{ page.website }}" class="tool-detail__visit" target="_blank" rel="{% if sponsored %}sponsored {% endif %}nofollow noopener" referrerpolicy="origin">
         Visit {{ page.name }} →
       </a>
       <p class="tool-detail__edit">
@@ -44,7 +51,7 @@ layout: default
 
   {% if content and content != "" %}
   <section class="tool-detail__body">
-    {{ content }}
+    {{ content | replace: '<a href="http', '<a rel="nofollow noopener" href="http' }}
   </section>
   {% endif %}
 

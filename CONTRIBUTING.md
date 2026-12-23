@@ -10,6 +10,17 @@ Every tool should **help you do something useful**. We list AI tools that enable
 
 i build ai stuff daily, live in claude code. if it's here, i use it or my agents do.
 
+Out of scope, closed on sight: passive entertainment, face-rating and appearance scoring, numerology and tarot, AI humanizers and detectors, interview-cheating tools, discounted API-credit resellers, anonymous API gateways, trading bots, dead sites, and listings whose claims don't match the product.
+
+## Two lanes
+
+- **Free:** open a PR. I review free submissions in batches when I get to them. No timeline, no guarantee.
+- **Fast lane, $29 one time:** reviewed within 7 days, listed with a Sponsored badge for 30 days if it fits, full refund if it doesn't. Start at https://ai.vocino.com/submit/
+
+Outbound links from the directory are `nofollow` (fast lane listings are marked Sponsored while featured). Submit for the readers, not for PageRank.
+
+Disclose it in your PR if you built or work on the tool.
+
 ## Adding a New Tool
 
 ### 1. Copy template

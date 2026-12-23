@@ -26,6 +26,7 @@
       <div class="tool-card__meta">
         {% if include.tool.api %}<span class="meta-badge"><iconify-icon icon="tabler:code" class="meta-badge__icon" aria-hidden="true"></iconify-icon>API</span>{% endif %}
         {% if include.tool.self_hosted %}<span class="meta-badge"><iconify-icon icon="tabler:server" class="meta-badge__icon" aria-hidden="true"></iconify-icon>Self-hosted</span>{% endif %}
+        {% assign today = site.time | date: "%Y-%m-%d" %}{% if include.tool.featured_until %}{% assign featured_until = include.tool.featured_until | date: "%Y-%m-%d" %}{% if featured_until >= today %}<span class="meta-badge">Sponsored</span>{% endif %}{% endif %}
       </div>
     </div>
   </a>

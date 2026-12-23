@@ -1,0 +1,46 @@
+name: Fast lane submission ($29)
+description: Expedited review for a tool listing on ai.vocino.com. Reviewed within 7 days, full refund if it doesn't fit the scope.
+title: "Fast lane: [tool name]"
+labels: ["fast-lane"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fast lane is $29 one time. Reviewed within 7 days. If the tool fits, it gets listed with a Sponsored badge for 30 days. If it doesn't fit, full refund. Outbound links are nofollow either way, this buys speed, not PageRank. After you submit, Vocino replies here with a payment link.
+  - type: input
+    id: tool-name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do?
+      description: One or two sentences. Who reaches for it, to finish what task?
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Your relationship to the tool
+      options:
+        - I built it
+        - I work on it
+        - No affiliation
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This tool helps someone build, create, research, or ship work. It is not entertainment, face-rating, a humanizer, an interview-cheating tool, a credit reseller, or a trading bot.
+          required: true
