@@ -91,10 +91,12 @@ Part of my path to building great AI-tools in public — Karpathy-style deep div
 <a href="https://github.com/Whs-Codeking" title="Whs-Codeking"><img src="https://avatars.githubusercontent.com/u/204150606?v=4" width="36" alt="Whs-Codeking" style="border-radius:50%"/></a>
 <a href="https://github.com/durofycom" title="durofycom"><img src="https://avatars.githubusercontent.com/u/328894810?v=4" width="36" alt="durofycom" style="border-radius:50%"/></a>
 <a href="https://github.com/fuyunzhishang" title="fuyunzhishang"><img src="https://avatars.githubusercontent.com/u/19215394?v=4" width="36" alt="fuyunzhishang" style="border-radius:50%"/></a>
+<a href="https://github.com/itsloukman" title="itsloukman"><img src="https://avatars.githubusercontent.com/u/10832846?v=4" width="36" alt="itsloukman" style="border-radius:50%"/></a>
 <a href="https://github.com/juxinzhang200-cell" title="juxinzhang200-cell"><img src="https://avatars.githubusercontent.com/u/244686833?v=4" width="36" alt="juxinzhang200-cell" style="border-radius:50%"/></a>
+<a href="https://github.com/langyi-ship-it" title="langyi-ship-it"><img src="https://avatars.githubusercontent.com/u/255881889?v=4" width="36" alt="langyi-ship-it" style="border-radius:50%"/></a>
 <a href="https://github.com/leokadieff-codes" title="leokadieff-codes"><img src="https://avatars.githubusercontent.com/u/244400445?v=4" width="36" alt="leokadieff-codes" style="border-radius:50%"/></a>
-<a href="https://github.com/lunareed720" title="lunareed720"><img src="https://avatars.githubusercontent.com/u/258781401?v=4" width="36" alt="lunareed720" style="border-radius:50%"/></a>
 <a href="https://github.com/runshouse" title="runshouse"><img src="https://avatars.githubusercontent.com/u/23641679?v=4" width="36" alt="runshouse" style="border-radius:50%"/></a>
+<a href="https://github.com/sdkfuyr" title="sdkfuyr"><img src="https://avatars.githubusercontent.com/u/3898804?v=4" width="36" alt="sdkfuyr" style="border-radius:50%"/></a>
 </div>
 <!-- readme: contributors -end -->
 
