@@ -15,7 +15,7 @@ Out of scope, closed on sight: passive entertainment, face-rating and appearance
 ## Two lanes
 
 - **Free:** open a PR. I review free submissions in batches when I get to them. No timeline, no guarantee.
-- **Fast lane, $29 one time:** reviewed within 7 days, listed with a Sponsored badge for 30 days if it fits, full refund if it doesn't. Start at https://ai.vocino.com/submit/
+- **Fast lane, $29 one time:** reviewed within 7 days, listed with a Sponsored badge for 30 days if it fits, full refund if it doesn't. Pay at https://pay.vocino.com/b/9B6aEQaJicMx3zp5XtcfK00 then open your PR and mention fast lane. Details: https://ai.vocino.com/submit/
 
 Outbound links from the directory are `nofollow` (fast lane listings are marked Sponsored while featured). Submit for the readers, not for PageRank.
 

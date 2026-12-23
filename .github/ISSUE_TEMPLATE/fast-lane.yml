@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Fast lane is $29 one time. Reviewed within 7 days. If the tool fits, it gets listed with a Sponsored badge for 30 days. If it doesn't fit, full refund. Outbound links are nofollow either way, this buys speed, not PageRank. After you submit, Vocino replies here with a payment link.
+        Fast lane is $29 one time. Reviewed within 7 days. If the tool fits, it gets listed with a Sponsored badge for 30 days. If it doesn't fit, full refund. Outbound links are nofollow either way, this buys speed, not PageRank. Pay here first: https://pay.vocino.com/b/9B6aEQaJicMx3zp5XtcfK00 then open this issue so the review clock is on record.
   - type: input
     id: tool-name
     attributes:
