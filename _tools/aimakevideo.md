@@ -2,7 +2,7 @@
 name: aiMakeVideo
 slug: aimakevideo
 website: https://aimakevideo.com/
-description: Use leading AI video and image models from one account and one credit balance: Kling, Seedance, Veo, MiniMax H3, Nano Banana, GPT Image and Seedream.
+description: "Use leading AI video and image models from one account and one credit balance: Kling, Seedance, Veo, MiniMax H3, Nano Banana, GPT Image and Seedream."
 categories:
   - video-generation
 use_cases:

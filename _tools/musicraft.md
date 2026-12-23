@@ -1,7 +1,7 @@
 ---
 name: MusiCraft AI
 slug: musicraft
-website: https://www.musicraft.ai/features/stem-splitter
+website: https://www.musicraft.ai/
 description: "MusiCraft AI generates songs, splits stems, masters tracks, and transcribes audio or printed scores into sheet music, MIDI, and MusicXML."
 categories:
   - audio-generation

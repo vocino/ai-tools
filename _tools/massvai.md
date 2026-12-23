@@ -18,6 +18,5 @@ features:
   - UI, database and auth included
   - Ready to edit and deploy
   - Free forever plan
-title: Massvai — AI App Builder
 ---
 Massvai is an AI app builder that turns a plain-English prompt into a full-stack Next.js app with UI, database and auth, ready to edit and deploy.

@@ -1,5 +1,4 @@
 ---
-published: false
 
 # Official name
 name: Thunai Edge
@@ -10,8 +9,7 @@ slug: thunai-edge
 # Official website
 website: https://www.thunai.ai/edge
 
-# SEO description (under 160 characters)
-Thunai Edge is local-first desktop AI that listens to calls, reads the screen and automates after-call work, privately, on the agent's own machine.
+description: "Thunai Edge is local-first desktop AI that listens to calls, reads the screen and automates after-call work, privately, on the agent's own machine."
 
 # Primary categories (1–3)
 categories:

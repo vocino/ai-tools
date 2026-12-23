@@ -21,8 +21,6 @@ features:
   - One-click publishing to a live link
   - Connect a custom domain you already own
   - Download the site as standalone HTML, CSS and JavaScript
-title: Say2Site — Design AI Tool
-image: /assets/images/og/tools/say2site.png
 ---
 Say2Site is an AI website builder for small businesses, freelancers and agencies. You describe what your business does in a sentence, and it designs the page, writes the website copy and makes it mobile-responsive in about a minute. Changes are made through chat instead of a drag-and-drop editor, and every edit is saved as a version.
 

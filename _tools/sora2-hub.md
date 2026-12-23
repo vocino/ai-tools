@@ -22,6 +22,5 @@ features:
   - Multiple generation models to pick from
   - Download results in minutes
   - Free credits to start
-title: Sora2 Hub — AI Video Generator
 ---
 Sora2 Hub is an AI image and video generation platform. Turn text prompts or a reference image into short videos and images, pick from multiple generation models, and download results in minutes. Free credits to start, paid plans for more.
