@@ -1092,19 +1092,6 @@
     "alive": true
   },
   {
-    "slug": "koboldcpp",
-    "name": "KoboldCpp",
-    "website": "https://github.com/LostRuins/koboldcpp",
-    "final_url": "https://github.com/LostRuins/koboldcpp",
-    "code": 200,
-    "redirects": 0,
-    "status": "alive",
-    "reason": "200 OK",
-    "action": "keep",
-    "parked": false,
-    "alive": true
-  },
-  {
     "slug": "leonardo-ai",
     "name": "Leonardo.ai",
     "website": "https://leonardo.ai",

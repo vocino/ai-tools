@@ -347,7 +347,7 @@
     "slug": "fireworks-ai",
     "name": "Fireworks AI",
     "website": "https://fireworks.ai",
-    "description": "Fireworks AI \u2014 fast inference for open-source LLMs with low-latency, OpenAI-compatible API. Serverless & dedicated, for text, image & code generation."
+    "description": "Fireworks AI — fast inference for open-source LLMs with low-latency, OpenAI-compatible API. Serverless & dedicated, for text, image & code generation."
   },
   {
     "file": "_tools/fliki.md",
@@ -571,7 +571,7 @@
     "slug": "joyfusion",
     "name": "JoyFusion",
     "website": "https://joyfusion.app",
-    "description": "JoyFusion AI \u2014 native Mac/iPad app running Stable Diffusion on Apple Silicon. 60+ templates, text-to-image, ControlNet & private on-device."
+    "description": "JoyFusion AI — native Mac/iPad app running Stable Diffusion on Apple Silicon. 60+ templates, text-to-image, ControlNet & private on-device."
   },
   {
     "file": "_tools/julius-ai.md",
@@ -607,13 +607,6 @@
     "name": "Kling AI",
     "website": "https://klingai.com",
     "description": "Kuaishou's AI video generator for creating cinematic, high-quality videos from text prompts or reference images."
-  },
-  {
-    "file": "_tools/koboldcpp.md",
-    "slug": "koboldcpp",
-    "name": "KoboldCpp",
-    "website": "https://github.com/LostRuins/koboldcpp",
-    "description": "Backend for running GGUF models locally with CPU and GPU support, API, and SillyTavern compatibility."
   },
   {
     "file": "_tools/krea-ai.md",
@@ -725,7 +718,7 @@
     "slug": "magnific",
     "name": "Magnific AI",
     "website": "https://magnific.ai",
-    "description": "Magnific AI \u2014 AI image upscaler & enhancer adding realistic detail at 4K-16K. Upscale, creativity slider & prompt-guided. Paid, API."
+    "description": "Magnific AI — AI image upscaler & enhancer adding realistic detail at 4K-16K. Upscale, creativity slider & prompt-guided. Paid, API."
   },
   {
     "file": "_tools/manus.md",
@@ -991,14 +984,14 @@
     "slug": "play-ht",
     "name": "Play.ht",
     "website": "https://play.ht",
-    "description": "Play.ht \u2014 free AI voice generator & voice cloning with 200+ voices. Text-to-speech, playht voice generator & real-time API. Free tier."
+    "description": "Play.ht — free AI voice generator & voice cloning with 200+ voices. Text-to-speech, playht voice generator & real-time API. Free tier."
   },
   {
     "file": "_tools/playground-ai.md",
     "slug": "playground-ai",
     "name": "Playground AI",
     "website": "https://playground.com",
-    "description": "Playground AI \u2014 free AI image generator & editor by playground ai. Text-to-image with v3, image expansion, eraser & 50 free designs. API + commercial rights."
+    "description": "Playground AI — free AI image generator & editor by playground ai. Text-to-image with v3, image expansion, eraser & 50 free designs. API + commercial rights."
   },
   {
     "file": "_tools/podcastle.md",
@@ -1124,7 +1117,7 @@
     "slug": "runway",
     "name": "Runway",
     "website": "https://runwayml.com",
-    "description": "Runway \u2014 AI creative suite for video generation & editing. Gen-3 text-to-video, image-to-video, green screen, motion tracking & VFX. Freemium + API."
+    "description": "Runway — AI creative suite for video generation & editing. Gen-3 text-to-video, image-to-video, green screen, motion tracking & VFX. Freemium + API."
   },
   {
     "file": "_tools/rytr.md",
@@ -1180,7 +1173,7 @@
     "slug": "snack-prompt",
     "name": "Snack Prompt",
     "website": "https://snackprompt.com",
-    "description": "Snack Prompt \u2014 free community for discovering and sharing snack prompts for ChatGPT, Midjourney & more. Vote, remix, and find top prompts curated by Vocino."
+    "description": "Snack Prompt — free community for discovering and sharing snack prompts for ChatGPT, Midjourney & more. Vote, remix, and find top prompts curated by Vocino."
   },
   {
     "file": "_tools/sourcegraph-cody.md",
@@ -1201,7 +1194,7 @@
     "slug": "spline-ai",
     "name": "Spline AI",
     "website": "https://spline.design",
-    "description": "Spline AI \u2014 AI 3D design tool for text-to-3D, AI texture generation & real-time collaboration. Browser-based spline ai editor for interactive 3D on the web."
+    "description": "Spline AI — AI 3D design tool for text-to-3D, AI texture generation & real-time collaboration. Browser-based spline ai editor for interactive 3D on the web."
   },
   {
     "file": "_tools/stability-stable-audio.md",
@@ -1215,7 +1208,7 @@
     "slug": "stable-diffusion",
     "name": "Stable Diffusion",
     "website": "https://stability.ai",
-    "description": "Stable Diffusion \u2014 open-source AI image generation model. Run locally or in cloud, ControlNet, inpainting & LoRA. Self-hosted, extensible community."
+    "description": "Stable Diffusion — open-source AI image generation model. Run locally or in cloud, ControlNet, inpainting & LoRA. Self-hosted, extensible community."
   },
   {
     "file": "_tools/sudowrite.md",
