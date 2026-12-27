@@ -85,22 +85,33 @@ Part of my path to building great AI-tools in public — Karpathy-style deep div
 <!-- readme: contributors -start -->
 <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">
 <a href="https://github.com/vocino" title="Vocino — curator"><img src="https://avatars.githubusercontent.com/u/65593?v=4" width="36" alt="Vocino" style="border-radius:50%"/></a>
+<a href="https://github.com/Aditya-thunai" title="Aditya-thunai"><img src="https://avatars.githubusercontent.com/u/365857425?v=4" width="36" alt="Aditya-thunai" style="border-radius:50%"/></a>
+<a href="https://github.com/Berry-hcy" title="Berry-hcy"><img src="https://avatars.githubusercontent.com/u/160813731?v=4" width="36" alt="Berry-hcy" style="border-radius:50%"/></a>
 <a href="https://github.com/BlueSkyID666" title="BlueSkyID666"><img src="https://avatars.githubusercontent.com/u/280636370?v=4" width="36" alt="BlueSkyID666" style="border-radius:50%"/></a>
 <a href="https://github.com/InsightFactoryAPP" title="InsightFactoryAPP"><img src="https://avatars.githubusercontent.com/u/168487014?v=4" width="36" alt="InsightFactoryAPP" style="border-radius:50%"/></a>
-<a href="https://github.com/Lucas-CX" title="Lucas-CX"><img src="https://avatars.githubusercontent.com/u/57147405?v=4" width="36" alt="Lucas-CX" style="border-radius:50%"/></a>
+<a href="https://github.com/LanternW" title="LanternW"><img src="https://avatars.githubusercontent.com/u/21134117?v=4" width="36" alt="LanternW" style="border-radius:50%"/></a>
+<a href="https://github.com/Luffy6677" title="Luffy6677"><img src="https://avatars.githubusercontent.com/u/145035797?v=4" width="36" alt="Luffy6677" style="border-radius:50%"/></a>
+<a href="https://github.com/TranslatorMax" title="TranslatorMax"><img src="https://avatars.githubusercontent.com/u/368542036?v=4" width="36" alt="TranslatorMax" style="border-radius:50%"/></a>
 <a href="https://github.com/Whs-Codeking" title="Whs-Codeking"><img src="https://avatars.githubusercontent.com/u/204150606?v=4" width="36" alt="Whs-Codeking" style="border-radius:50%"/></a>
 <a href="https://github.com/akii-technologies" title="akii-technologies"><img src="https://avatars.githubusercontent.com/u/170073448?v=4" width="36" alt="akii-technologies" style="border-radius:50%"/></a>
+<a href="https://github.com/danesiolthoff-stack" title="danesiolthoff-stack"><img src="https://avatars.githubusercontent.com/u/348828716?v=4" width="36" alt="danesiolthoff-stack" style="border-radius:50%"/></a>
 <a href="https://github.com/durofycom" title="durofycom"><img src="https://avatars.githubusercontent.com/u/328894810?v=4" width="36" alt="durofycom" style="border-radius:50%"/></a>
 <a href="https://github.com/fdarkaou" title="fdarkaou"><img src="https://avatars.githubusercontent.com/u/62242714?v=4" width="36" alt="fdarkaou" style="border-radius:50%"/></a>
 <a href="https://github.com/fuyunzhishang" title="fuyunzhishang"><img src="https://avatars.githubusercontent.com/u/19215394?v=4" width="36" alt="fuyunzhishang" style="border-radius:50%"/></a>
+<a href="https://github.com/goodyorkye" title="goodyorkye"><img src="https://avatars.githubusercontent.com/u/637475?v=4" width="36" alt="goodyorkye" style="border-radius:50%"/></a>
+<a href="https://github.com/hiETsang" title="hiETsang"><img src="https://avatars.githubusercontent.com/u/14858235?v=4" width="36" alt="hiETsang" style="border-radius:50%"/></a>
 <a href="https://github.com/itsloukman" title="itsloukman"><img src="https://avatars.githubusercontent.com/u/10832846?v=4" width="36" alt="itsloukman" style="border-radius:50%"/></a>
-<a href="https://github.com/juxinzhang200-cell" title="juxinzhang200-cell"><img src="https://avatars.githubusercontent.com/u/244686833?v=4" width="36" alt="juxinzhang200-cell" style="border-radius:50%"/></a>
-<a href="https://github.com/langyi-ship-it" title="langyi-ship-it"><img src="https://avatars.githubusercontent.com/u/255881889?v=4" width="36" alt="langyi-ship-it" style="border-radius:50%"/></a>
 <a href="https://github.com/leokadieff-codes" title="leokadieff-codes"><img src="https://avatars.githubusercontent.com/u/244400445?v=4" width="36" alt="leokadieff-codes" style="border-radius:50%"/></a>
 <a href="https://github.com/mesmerlord" title="mesmerlord"><img src="https://avatars.githubusercontent.com/u/76161333?v=4" width="36" alt="mesmerlord" style="border-radius:50%"/></a>
+<a href="https://github.com/mirzemehdi" title="mirzemehdi"><img src="https://avatars.githubusercontent.com/u/32781662?v=4" width="36" alt="mirzemehdi" style="border-radius:50%"/></a>
 <a href="https://github.com/pluginmd" title="pluginmd"><img src="https://avatars.githubusercontent.com/u/249755733?v=4" width="36" alt="pluginmd" style="border-radius:50%"/></a>
+<a href="https://github.com/princehuang" title="princehuang"><img src="https://avatars.githubusercontent.com/u/11406914?v=4" width="36" alt="princehuang" style="border-radius:50%"/></a>
 <a href="https://github.com/runshouse" title="runshouse"><img src="https://avatars.githubusercontent.com/u/23641679?v=4" width="36" alt="runshouse" style="border-radius:50%"/></a>
+<a href="https://github.com/say2site" title="say2site"><img src="https://avatars.githubusercontent.com/u/366747344?v=4" width="36" alt="say2site" style="border-radius:50%"/></a>
 <a href="https://github.com/sdkfuyr" title="sdkfuyr"><img src="https://avatars.githubusercontent.com/u/3898804?v=4" width="36" alt="sdkfuyr" style="border-radius:50%"/></a>
+<a href="https://github.com/stimQQ" title="stimQQ"><img src="https://avatars.githubusercontent.com/u/138348083?v=4" width="36" alt="stimQQ" style="border-radius:50%"/></a>
+<a href="https://github.com/sunbuilds" title="sunbuilds"><img src="https://avatars.githubusercontent.com/u/21246253?v=4" width="36" alt="sunbuilds" style="border-radius:50%"/></a>
+<a href="https://github.com/wangrunlin" title="wangrunlin"><img src="https://avatars.githubusercontent.com/u/64216877?v=4" width="36" alt="wangrunlin" style="border-radius:50%"/></a>
 <a href="https://github.com/xqliu" title="xqliu"><img src="https://avatars.githubusercontent.com/u/22554?v=4" width="36" alt="xqliu" style="border-radius:50%"/></a>
 </div>
 <!-- readme: contributors -end -->
